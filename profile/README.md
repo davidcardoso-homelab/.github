@@ -37,6 +37,9 @@ Para reproduzir o ambiente completo, siga a ordem abaixo:
 7. [**kubernetes-dashboard**](https://github.com/davidcardoso-homelab/kubernetes-dashboard) 🔒  
 	Interface web para visualizar e gerenciar o cluster com o [Headlamp](https://headlamp.dev/) (substituto do Kubernetes Dashboard, que foi arquivado).
 
+8. [**ai**](https://github.com/davidcardoso-homelab/ai) 🔒  
+	Agente de IA [Hermes Agent](https://hermes-agent.nousresearch.com/) (Nous Research) com dashboard web e bot no Telegram, rodando em sandbox isolado por NetworkPolicy.
+
 ---
 
 ## Como Utilizar
