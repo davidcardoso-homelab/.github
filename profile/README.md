@@ -32,13 +32,16 @@ Para reproduzir o ambiente completo, siga a ordem abaixo:
 	Provisionamento automatico de banco de dados dentro do cluster kubernetes.
 
 6. [**media**](https://github.com/davidcardoso-homelab/media) 🔒  
-	Central de mídia com Jellyfin, Sonarr, Radarr, qBittorrent, Bazarr, Prowlarr, Homarr e Jellyseerr, todos orquestrados via Kubernetes.
+	Central de mídia com Jellyfin, Sonarr, Radarr, qBittorrent, Bazarr, Prowlarr, pyLoad e Jellyseerr, todos orquestrados via Kubernetes.
 
 7. [**kubernetes-dashboard**](https://github.com/davidcardoso-homelab/kubernetes-dashboard) 🔒  
 	Interface web para visualizar e gerenciar o cluster com o [Headlamp](https://headlamp.dev/) (substituto do Kubernetes Dashboard, que foi arquivado).
 
 8. [**ai**](https://github.com/davidcardoso-homelab/ai) 🔒  
 	Agente de IA [Hermes Agent](https://hermes-agent.nousresearch.com/) (Nous Research) com dashboard web e bot no Telegram, rodando em sandbox isolado por NetworkPolicy.
+
+9. [**home**](https://github.com/davidcardoso-homelab/home) 🔒  
+	Automação residencial com [Home Assistant](https://www.home-assistant.io/): TVs, ares-condicionados, energia solar, rede, mídia e Alexa num só painel.
 
 ---
 
