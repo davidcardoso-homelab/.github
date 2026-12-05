@@ -43,6 +43,9 @@ Para reproduzir o ambiente completo, siga a ordem abaixo:
 9. [**home**](https://github.com/davidcardoso-homelab/home) 🔒  
 	Automação residencial com [Home Assistant](https://www.home-assistant.io/): TVs, ares-condicionados, energia solar, rede, mídia e Alexa num só painel.
 
+10. [**cpfl-fatura**](https://github.com/davidcardoso-homelab/cpfl-fatura) 🔒  
+	Robô de uso pessoal que traz os dados da conta de energia (CPFL/RGE) para o Home Assistant: valor, vencimento, consumo e tarifa.
+
 ---
 
 ## Como Utilizar
